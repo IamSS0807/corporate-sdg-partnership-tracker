@@ -5,7 +5,6 @@ An end-to-end Business Development and ESG intelligence project built with **Pyt
 ## Project Objective
 Rather than approaching corporate partners with generic sponsorship requests, this project converts qualitative sustainability reports into a ranked Business Development pipeline—identifying where a company's published 2030/2040 social impact and workforce goals align with youth leadership and early-career talent initiatives.
 
-> *Note: This independent prototype was modeled around student-run youth leadership and global internship frameworks (such as AIESEC) to demonstrate how ESG intelligence can elevate corporate partnership outreach.*
 
 ## Methodology & Scoring Model
 1. **Data Extraction:** Sourced verified Net-Zero timelines, renewable electricity percentages, female workforce representation, and local Australian community initiatives from 2025–2026 Corporate Impact & ESG Reports.
