@@ -3,6 +3,8 @@
 An end-to-end Business Development and ESG intelligence project built with **Python (Pandas)** and **Microsoft Power BI**. This tool benchmarks five major employers operating in Australia—**Deloitte, Atlassian, Microsoft, Thoughtworks, and Vocus**—against UN Sustainable Development Goals (**SDGs 4, 5, 8, 10, and 13**) to prioritize corporate outreach and tailor youth partnership proposals.
 
 ## Project Objective
+# Business Question: How can youth-led organizations systematically evaluate corporate ESG and UN SDG commitments across major Australian employers to prioritize high-fit partnership targets and tailor mutually beneficial value propositions?
+
 Rather than approaching corporate partners with generic sponsorship requests, this project converts qualitative sustainability reports into a ranked Business Development pipeline—identifying where a company's published 2030/2040 social impact and workforce goals align with youth leadership and early-career talent initiatives.
 
 
